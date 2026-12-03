@@ -2,7 +2,7 @@
     "name": "Meal Tracker",
     "short_name": "MealTracker",
     "description": "Real-time meal tracking dashboard",
-    "start_url": "/",
+    "start_url": "./",
     "display": "standalone",
     "background_color": "#0f0f1a",
     "theme_color": "#6366f1",

@@ -1,12 +1,12 @@
-const CACHE_NAME = 'meal-tracker-v5';
+const CACHE_NAME = 'meal-tracker-v6';
 const urlsToCache = [
-    '/',
-    '/index.html',
-    '/signup.html',
-    '/styles.css',
-    '/shared.js',
-    '/app.js',
-    '/manifest.json'
+    './',
+    './index.html',
+    './signup.html',
+    './styles.css',
+    './shared.js',
+    './app.js',
+    './manifest.json'
 ];
 
 // Install event - cache static assets
