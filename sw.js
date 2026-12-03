@@ -1,9 +1,10 @@
-const CACHE_NAME = 'meal-tracker-v2';
+const CACHE_NAME = 'meal-tracker-v5';
 const urlsToCache = [
     '/',
     '/index.html',
     '/signup.html',
     '/styles.css',
+    '/shared.js',
     '/app.js',
     '/manifest.json'
 ];
@@ -53,14 +54,13 @@ self.addEventListener('fetch', (event) => {
     event.respondWith(
         fetch(event.request)
             .then((response) => {
-                // Clone the response
-                const responseClone = response.clone();
-
-                // Cache the fetched response
-                caches.open(CACHE_NAME)
-                    .then((cache) => {
-                        cache.put(event.request, responseClone);
-                    });
+                if (response && response.ok && response.type === 'basic') {
+                    const responseClone = response.clone();
+                    caches.open(CACHE_NAME)
+                        .then((cache) => {
+                            cache.put(event.request, responseClone);
+                        });
+                }
 
                 return response;
             })

@@ -674,6 +674,8 @@ tbody tr:nth-last-child(-n+3) td:first-child {
     .status-bar {
         width: 100%;
         justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 12px;
     }
 
     .stat-card {
@@ -1012,4 +1014,15 @@ tbody tr:nth-last-child(-n+3) td:first-child {
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
+}
+
+/* Focus-visible accessibility */
+.month-btn:focus-visible,
+.refresh-btn:focus-visible,
+.signout-btn:focus-visible,
+.signin-link:focus-visible,
+.member-option:focus-visible,
+.signin-btn:focus-visible {
+    outline: 2px solid var(--primary-light);
+    outline-offset: 2px;
 }
